@@ -1,0 +1,7 @@
+
+<resources>
+<string name="app_name">My First App</string>
+<string name="enter_both_numbers">Введите оба числа</string>
+<string name="result">Результат:</string>
+<string name="input_error">Ошибка: введите числа</string>
+</resources>
